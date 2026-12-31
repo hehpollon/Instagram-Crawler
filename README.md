@@ -47,7 +47,7 @@ Usage:
     
 Options:
     -q QUERY  username, add '#' to search for hashtags, e.g. 'username' or '#hashtag'
-                  For multiple query seperate with comma, e.g. 'username1, username2, #hashtag'
+                  For multiple query separate with comma, e.g. 'username1, username2, #hashtag'
 
     -n NUM    number of returned posts [default: 10000]
 
